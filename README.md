@@ -43,8 +43,8 @@ Ejemplo:
 
 Clona este repositorio:
 
-git clone https://github.com/tuusuario/cybersecurity-dashboard.git
-cd cybersecurity-dashboard
+git clone https://github.com/Mxrti15/Dashboard_Ciberseguridad_Jupyter_Notebook.git
+cd Dashboard_Ciberseguridad_Jupyter_Notebook
 
 
 Crea un entorno virtual (opcional pero recomendado):
